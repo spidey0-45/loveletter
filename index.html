@@ -1,0 +1,69 @@
+<html>
+
+<head>
+	<meta charset="utf-8">
+</head>
+
+<body id="bgc">
+	<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+	<title>Heart Animation</title>
+	<link rel="icon" type="image/x-icon" href="https://i.loli.net/2021/06/03/lFg2V4WUcmkB98G.png">
+	<meta name="language" content="zh-CN">
+	<!-- <meta name="title" content=""> -->
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+	<script type="text/javascript" src="js/js.js"></script>
+	<script type="text/javascript" src="js/main.js"></script>
+	<div class="mb-box">
+		<div class="bb">
+
+			<h2>It's your birthday Jerry!!</h2>
+			<div class="bb_text">
+				<div id="code">
+					Hey!! Hope everything is okay. Thanks for opening this link.
+					<br>Today is your birthday. Happiest birthday ever dear Jerry ❤️. May all of your dreams come true . Enjoy your life as you want to. 
+					<br>As I said before, I'm always there for you no matter what happens. Meeting you is the best part of my life. Spending those beautiful moments with you are the best moments forever ,those are unforgotable. Thank you again for making my life so beautiful. 
+					<br> And remember one thing I will love you till the flowers bloom and the birds sing. I will love you till the end of time and even beyond, I will never regret for my decision. 
+					<br>
+					Here a two lines of a song for you --<br> If the world was ending <br>I wanna be next to you !! <br> Thanks a lot for everything!
+			</div>
+			<p class="bb_myname">
+				-- Yours TOM <br>
+			</p>
+
+		</div>
+	</div>
+
+	<script>
+		Element.prototype.typewriter = function (a) {
+			var d = this,
+				c = d.innerHTML,
+				b = 0;
+			d.innerHTML = "";
+			var e = setInterval(function () {
+				var f = c.substr(b, 1);
+				if (f == "<") {
+					b = c.indexOf(">", b) + 1
+				} else {
+					b++
+				}
+				d.innerHTML = c.substring(0, b) + (b & 1 ? "_" : "");
+				if (b >= c.length) {
+					clearInterval(e)
+				}
+			}, 150)
+			return this
+
+		}
+		document.getElementById("code").typewriter();
+	</script>
+	<audio id="main_audio" autoplay="autoplay" preload="auto" loop="">
+		<source src="http://t.cn/RRxEs1c" type="audio/mpeg">
+	</audio>
+	<script type="text/javascript" src="js/count.js"></script>
+
+
+	<script type="text/javascript" async="" src="js/su.js"></script>
+
+</body>
+
+</html>
